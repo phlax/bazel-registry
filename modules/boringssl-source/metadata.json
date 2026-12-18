@@ -11,7 +11,8 @@
         "googlesource:boringssl"
     ],
     "versions": [
-        "0.20260929.0.envoy"
+        "0.20260929.0.envoy",
+        "0.20261208.0.envoy"
     ],
     "yanked_versions": {}
 }
